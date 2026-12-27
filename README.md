@@ -1,3 +1,8 @@
+- **[KUAF Edu](https://edu.kuaf.uz) & [KUAF Talaba](https://talaba.kuaf.uz)** — digital platforms powering university management and student services at Kokand University Andijan Branch.
+- **[KBG School](https://kbgschool.uz)** — a digital platform for school management and education.
+- **[INJU](https://github.com/uzbekona-dev/inju.uz)** — a retail operating system connecting stores, suppliers, couriers and customers across [inju.uz](https://inju.uz).
+- **[CaravanTable](https://github.com/xurshidbek1806/caravantable)** — a focused desktop database manager for PostgreSQL, MySQL and SQLite.
+
 # Hi, I'm Xurshidbek 👋
 
 Co-founder & Lead Developer at **[uzbekona.dev](https://uzbekona.dev)**. I build practical products for businesses, education and developers.
